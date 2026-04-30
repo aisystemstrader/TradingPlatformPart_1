@@ -266,7 +266,7 @@ Inside AI Systems Trader the full setup includes all seven features:
 
 ✅ Multi-stock comparison — analyse multiple tickers side by side ✅ Sector scanning — find momentum across an entire sector automatically ✅ Alert system — get notified when specific conditions are met ✅ Persistent watchlist dashboard — all your stocks live in one view ✅ Custom analysis templates — shape the output to match your style ✅ News integration — price context plus recent news in one report ✅ Complete prompt library for all seven features
 
-**Join at:** skool.com/aisystemstrader
+**Join at:** [skool.com/aisystemstrader](https://www.skool.com/ai-systems-trader-2580/about)
 
 ---
 
